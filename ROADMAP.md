@@ -5,8 +5,9 @@
 - [x] SW Radio ’98
 - [x] Public development diary
 
+- [x] HOTFIX 001: film submission availability check
+
 ## Next
-- [ ] Restore film submission controls.
 - [ ] Continue interface polish and usability improvements.
 
 ## Future
