@@ -33,6 +33,10 @@ Inspired by the personal websites and desktop software of the late 1990s.
 
 ## LATEST BUILD
 
+### HOTFIX 001
+
+**11.12.2026** · Film submission availability checked. See [patch notes](CHANGELOG.md).
+
 ### Christmas Update ’98 // Vol. I
 
 **11.12.2026 · RELEASE 001**
