@@ -49,8 +49,6 @@ Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL · TMDB · Verce
 
 <div align="center">
 
-**SEE YOU IN THE NEXT BUILD.**
-
 © 2026 SW EMPIRE FILMCLUB
 
 </div>
