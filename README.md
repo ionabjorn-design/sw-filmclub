@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./Snowy%20Windows%2098%20Film%20Club.png" alt="SW Empire Filmclub — Christmas Update ’98" width="100%">
+</p>
+
 <div align="center">
 
 # SW EMPIRE FILMCLUB
