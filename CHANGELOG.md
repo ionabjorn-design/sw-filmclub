@@ -1,5 +1,11 @@
 # CHANGELOG.LOG
 
+## HOTFIX 001
+
+11 December 2026
+
+- Film submission availability checked. The reported missing controls are no longer reproduced when voting is open.
+
 ## Christmas Update ’98 // Vol. I
 
 11 December 2026 · RELEASE 001
@@ -14,8 +20,5 @@
 - Archive management.
 - Decimal ratings.
 - Reviews for winning films.
-
-### Known issues
-- Film submission controls are currently missing. A hotfix is planned.
 
 **SEE YOU IN THE NEXT BUILD.**
