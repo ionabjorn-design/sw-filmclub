@@ -30,8 +30,19 @@ Inspired by the personal websites and desktop software of the late 1990s.
 - Decimal film ratings
 - Seasonal desktop themes and animated artwork
 - SW Radio ’98 with an integrated music player
+- SW SKI ’98.EXE, a retro downhill arcade game
 
 ## LATEST BUILD
+
+### SW SKI ’98.EXE // ARCADE UPDATE 003
+
+**11.12.2026 · RELEASED**
+
+A SkiFree-inspired endless downhill arcade game with custom pixel art, obstacles, collectibles, scoring and a pursuing yeti. Yeti balance and edge-scoring exploits addressed.
+
+[Read the patch notes](CHANGELOG.md#sw-ski-98exe--arcade-update-003)
+
+## PREVIOUS BUILDS
 
 ### Window Manager ’98 // UPDATE 002
 
@@ -40,8 +51,6 @@ Inspired by the personal websites and desktop software of the late 1990s.
 Move, resize, maximize and restore the browser window. Window geometry persists across reloads, while SW Radio ’98 continues playing independently.
 
 [Read the patch notes](CHANGELOG.md#window-manager-98--update-002)
-
-## PREVIOUS BUILDS
 
 ### HOTFIX 001
 
