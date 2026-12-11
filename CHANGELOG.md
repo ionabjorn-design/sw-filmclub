@@ -1,5 +1,14 @@
 # CHANGELOG.LOG
 
+## FILM CLUB CASINO // ARCADE UPDATE 004
+
+12 December 2026 · Development complete
+
+### Added
+- Film-themed slot machine mini-game in the Windows 98 desktop style.
+- Custom pixel-art reels, symbols and festive Snow Maiden mascot.
+- Virtual club credits for entertainment only, with no real-money gambling.
+
 ## SW SKI ’98.EXE // ARCADE UPDATE 003
 
 11 December 2026 · Released
