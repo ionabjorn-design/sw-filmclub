@@ -2,7 +2,7 @@
 
 ## FILM CLUB CASINO // ARCADE UPDATE 004
 
-12 December 2026 · Development complete
+12 December 2026 · Released to Production
 
 ### Added
 - Film-themed slot machine mini-game in the Windows 98 desktop style.
