@@ -1,5 +1,18 @@
 # CHANGELOG.LOG
 
+## SW SKI ’98.EXE // ARCADE UPDATE 003
+
+11 December 2026 · Released
+
+### Added
+- SkiFree-inspired endless downhill arcade game integrated into the SW ’98 desktop.
+- Custom pixel-art skier, snowy terrain, obstacles and collectibles.
+- Scoring and yeti pursuit mechanics.
+
+### Fixed
+- Rebalanced the yeti pursuit to make escape achievable.
+- Addressed an exploit allowing continuous score farming along the left and right edges of the course.
+
 ## Window Manager ’98 // UPDATE 002
 
 11 December 2026 · Released to Production
