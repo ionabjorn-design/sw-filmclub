@@ -33,6 +33,16 @@ Inspired by the personal websites and desktop software of the late 1990s.
 
 ## LATEST BUILD
 
+### Window Manager ’98 // UPDATE 002
+
+**11.12.2026 · RELEASED**
+
+Move, resize, maximize and restore the browser window. Window geometry persists across reloads, while SW Radio ’98 continues playing independently.
+
+[Read the patch notes](CHANGELOG.md#window-manager-98--update-002)
+
+## PREVIOUS BUILDS
+
 ### HOTFIX 001
 
 **11.12.2026** · Film submission availability checked. See [patch notes](CHANGELOG.md).
